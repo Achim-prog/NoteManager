@@ -1,0 +1,2 @@
+wwwroot\index.html
+D:\Учебная практика\NoteManager\NoteManager\wwwroot\index.html

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NoteManager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07ddbf6779137301eba029c5092135bd50d075ab")]
 [assembly: System.Reflection.AssemblyProductAttribute("NoteManager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NoteManager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
